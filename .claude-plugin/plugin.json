@@ -1,0 +1,8 @@
+{
+  "name": "new-workers-app",
+  "description": "用 workers-app-kit 範本（Cloudflare Workers＋D1＋Zod）開一個新的網頁 App 資料夾",
+  "version": "0.1.0",
+  "author": { "name": "leepoweii" },
+  "repository": "https://github.com/leepoweii/new-workers-app",
+  "license": "MIT"
+}

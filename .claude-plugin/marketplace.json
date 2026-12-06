@@ -1,0 +1,14 @@
+{
+  "name": "new-workers-app",
+  "description": "用講的做網頁 App：從 workers-app-kit 範本開新專案的 skill",
+  "owner": {
+    "name": "leepoweii"
+  },
+  "plugins": [
+    {
+      "name": "new-workers-app",
+      "source": "./",
+      "description": "用 workers-app-kit 範本開一個新的網頁 App 資料夾"
+    }
+  ]
+}
